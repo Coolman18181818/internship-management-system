@@ -16,5 +16,10 @@ namespace OOP_Assignment_G10
         {
             InitializeComponent();
         }
+
+        private void btnHi_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Hihihihihihi");
+        }
     }
 }
