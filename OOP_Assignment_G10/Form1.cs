@@ -19,7 +19,12 @@ namespace OOP_Assignment_G10
 
         private void btnHi_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Hihihihihihi");
+            MessageBox.Show("No Happy");
+        }
+
+        private void btncool_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("cool!!!!!!!!!!!!!!!!!!");
         }
     }
 }
