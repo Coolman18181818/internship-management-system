@@ -106,11 +106,3 @@ Select * from Jobs where [Status] = 'Open'
 SELECT * FROM Applications
 Select * from Logbooks
 
-drop table Jobs
-drop table Companies
-drop table Supervisors
-drop table Users
-drop table Students
-drop table Applications
-drop table Logbooks
-drop table Evaluations

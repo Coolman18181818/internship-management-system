@@ -26,7 +26,7 @@ namespace OOP_Assignment_G10.Properties {
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.SpecialSettingAttribute(global::System.Configuration.SpecialSetting.ConnectionString)]
-        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=AYATSUKI\\MSSQLSERVER01;Initial Catalog=OOPGroup10;Integrated Security" +
+        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=(LocalDB)\\MSSQLLocalDB;Initial Catalog=OOPGroup10;Integrated Security" +
             "=True;Encrypt=True;TrustServerCertificate=True")]
         public string OOPGroup10ConnectionString {
             get {

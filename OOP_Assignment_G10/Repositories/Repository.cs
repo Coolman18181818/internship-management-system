@@ -14,7 +14,7 @@ namespace OOP_Assignment_G10.Repositories
     public partial class Repository
     {
         //database connection string
-        private const string connectionString = "Data Source=LAPTOP-HLN1BGG5\\MSSQL2022;Initial Catalog=OOPGroup10;Integrated Security=True;";
+        private const string connectionString = "Data Source=(LocalDB)\\MSSQLLocalDB;Initial Catalog=OOPGroup10;Integrated Security=True;";
 
         //show connection fail message
         private void connectionFail()

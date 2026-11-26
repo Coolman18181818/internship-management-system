@@ -21,7 +21,7 @@ namespace OOP_Assignment_G10
 
     public partial class SupervisorForm : Form
 
-    {   public readonly string connectionString = "Data Source=DESKTOP-UJ4UFMF\\MSSQLSERVER03;Initial Catalog=OOPGroup10;Integrated Security=True;";
+    {   public readonly string connectionString = "Data Source=(LocalDB)\\MSSQLLocalDB;Initial Catalog=OOPGroup10;Integrated Security=True;";
         private readonly string application;
         private readonly string Evaluation;
         private User currentuser;                                     //currentuser = object, User = Class/Blueprint
