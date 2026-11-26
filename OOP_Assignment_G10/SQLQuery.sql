@@ -25,6 +25,11 @@ Create table Supervisors
 (SupervisorID int Primary Key Identity (1, 1),
 UserID int Foreign Key References Users(UserID));
 
+Create table HumanResources
+(HRID int Primary Key Identity (1, 1),
+UserID int Foreign Key References Users(UserID),
+CompanyID int Foreign Key References Companies(CompanyID));
+
 Create table Students
 (StudentID int Primary Key Identity (1, 1),
 UserID int Foreign Key References Users(UserID),
@@ -63,7 +68,12 @@ insert into Users values
 ('Jim','Jim@gmail.com', 'abc123', null, 'Student'),
 ('Sam','Sam@gmail.com', 'abc123', null, 'Student'),
 ('Ramli','Ramli@gmail.com', 'abc123', null, 'Supervisor'),
-('Adam Eve','AdamEve@gmail.com', 'abc123', null, 'Supervisor');
+('Adam Eve','AdamEve@gmail.com', 'abc123', null, 'Supervisor'),
+('Admin','Admin@gmail.com', 'abc123', null, 'Admin'),
+('Lee HR','HR@gmail.com', 'abc123', null, 'HR');
+
+-- The app compares SHA-256 (Base64) hashes at login, so store the demo password 'abc123' hashed
+update Users set [Password] = 'bKE9UspwyIPg8LsQHkJaiehiTeUdstI5JZOvaoQRgJA=' where [Password] = 'abc123';
 
 insert into Supervisors values
 (6),
@@ -74,6 +84,9 @@ insert into Companies values
 ('KawCompany', 'Johor'),
 ('YeapCompany', 'Penang'),
 ('LeeCompany', 'KL');
+
+insert into HumanResources values
+(9, 4);
 
 insert into Jobs values
 ('Software Engineer', 1, 'Bachelor of Computer Science', 3000, 5000, 'Responsible for backend development','Open'),
